@@ -1,122 +1,122 @@
 {
-  "forecast_generated_at_utc": "2026-12-24T16:56:12.275786+00:00",
-  "current_conditions_time": "2026-12-24T22:15:00",
-  "current_aqi": 131.52,
+  "forecast_generated_at_utc": "2026-12-24T21:46:03.857060+00:00",
+  "current_conditions_time": "2026-12-25T03:15:00",
+  "current_aqi": 152.75,
   "primary_pollutant": "pm2_5",
   "location_coords": {
     "latitude": 13.0270199,
     "longitude": 77.494094
   },
   "current_weather": {
-    "temperature": 21.6,
-    "humidity": 64,
-    "wind_speed": 8.5,
-    "visibility": 15800.0,
+    "temperature": 18.4,
+    "humidity": 84,
+    "wind_speed": 9.6,
+    "visibility": 12740.0,
     "precipitation": 0.0,
-    "pressure": 1017.2
+    "pressure": 1015.1
   },
   "current_pollutants": {
     "pm2_5": {
-      "value": 69.94,
-      "sub_index": 131.51931034482757
+      "value": 76.16,
+      "sub_index": 152.75310344827585
     },
     "pm10": {
-      "value": 80.49,
-      "sub_index": 80.49
+      "value": 86.18,
+      "sub_index": 86.18
     },
     "co": {
-      "value": 418.07,
-      "sub_index": 20.9035
+      "value": 438.39,
+      "sub_index": 21.9195
     },
     "no2": {
-      "value": 7.66,
-      "sub_index": 9.575
-    },
-    "o3": {
-      "value": 94.03,
-      "sub_index": 94.03
-    },
-    "so2": {
       "value": 5.49,
       "sub_index": 6.862500000000001
     },
+    "o3": {
+      "value": 76.05,
+      "sub_index": 76.05
+    },
+    "so2": {
+      "value": 4.52,
+      "sub_index": 5.6499999999999995
+    },
     "nh3": {
-      "value": 2.69,
-      "sub_index": 0.6725
+      "value": 2.32,
+      "sub_index": 0.58
     }
   },
   "hourly_forecast": [
     {
-      "time": "2026-12-24T23:15:00",
-      "hours_ahead": 1,
-      "aqi": 134.66
-    },
-    {
-      "time": "2026-12-25T00:15:00",
-      "hours_ahead": 2,
-      "aqi": 137.05
-    },
-    {
-      "time": "2026-12-25T01:15:00",
-      "hours_ahead": 3,
-      "aqi": 144.09
-    },
-    {
       "time": "2026-12-25T04:15:00",
+      "hours_ahead": 1,
+      "aqi": 144.45
+    },
+    {
+      "time": "2026-12-25T05:15:00",
+      "hours_ahead": 2,
+      "aqi": 144.38
+    },
+    {
+      "time": "2026-12-25T06:15:00",
+      "hours_ahead": 3,
+      "aqi": 155.59
+    },
+    {
+      "time": "2026-12-25T09:15:00",
       "hours_ahead": 6,
-      "aqi": 140.51
+      "aqi": 165.19
     },
     {
-      "time": "2026-12-25T10:15:00",
+      "time": "2026-12-25T15:15:00",
       "hours_ahead": 12,
-      "aqi": 137.26
+      "aqi": 110.13
     },
     {
-      "time": "2026-12-25T16:15:00",
+      "time": "2026-12-25T21:15:00",
       "hours_ahead": 18,
-      "aqi": 90.64
+      "aqi": 109.86
     },
     {
-      "time": "2026-12-25T22:15:00",
+      "time": "2026-12-26T03:15:00",
       "hours_ahead": 24,
-      "aqi": 100.18
+      "aqi": 113.64
     }
   ],
   "daily_forecast": [
     {
-      "date": "2026-12-25",
-      "days_ahead": 1,
-      "avg_aqi": 90.31
-    },
-    {
       "date": "2026-12-26",
-      "days_ahead": 2,
-      "avg_aqi": 107.43
+      "days_ahead": 1,
+      "avg_aqi": 114.4
     },
     {
       "date": "2026-12-27",
-      "days_ahead": 3,
-      "avg_aqi": 93.73
+      "days_ahead": 2,
+      "avg_aqi": 109.69
     },
     {
       "date": "2026-12-28",
-      "days_ahead": 4,
-      "avg_aqi": 107.13
+      "days_ahead": 3,
+      "avg_aqi": 83.0
     },
     {
       "date": "2026-12-29",
-      "days_ahead": 5,
-      "avg_aqi": 98.43
+      "days_ahead": 4,
+      "avg_aqi": 77.06
     },
     {
       "date": "2026-12-30",
-      "days_ahead": 6,
-      "avg_aqi": 85.57
+      "days_ahead": 5,
+      "avg_aqi": 81.47
     },
     {
       "date": "2026-12-31",
+      "days_ahead": 6,
+      "avg_aqi": 79.51
+    },
+    {
+      "date": "2027-01-01",
       "days_ahead": 7,
-      "avg_aqi": 80.33
+      "avg_aqi": 69.67
     }
   ]
 }
